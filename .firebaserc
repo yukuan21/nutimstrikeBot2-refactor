@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "default": "nutimstrike",
+    "botTest": "imtest-532b7",
+    "nutimstrike": "nutimstrike"
+  },
+  "targets": {},
+  "etags": {}
+}
